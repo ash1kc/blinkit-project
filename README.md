@@ -1,5 +1,8 @@
 # Blinkit Sales Analysis Dashboard
 
+<img width="1350" height="734" alt="Screenshot 2026-05-23 121606" src="https://github.com/user-attachments/assets/cabd87d4-e751-4f41-bb17-ce391f3c2676" />
+
+
 ## Project Overview
 
 This project focuses on analyzing Blinkit's sales performance, customer satisfaction, and inventory distribution using interactive Power BI dashboards.
